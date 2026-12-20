@@ -6,7 +6,7 @@ categories:
 tags:
   - 文件上传
 description: 学习文件传中喵！
-cover: /img/cover-tech.svg
+cover: /img/covers/fustudy.webp
 comments: true
 ---
 

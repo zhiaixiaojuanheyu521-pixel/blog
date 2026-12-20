@@ -1,0 +1,196 @@
+/* ==========================================================
+   Yuu 博客 · 水墨主题
+   宣纸底色 + 墨色文字，覆盖 Butterfly 的 CSS 变量
+   ========================================================== */
+
+/* ---------------- 浅色模式（宣纸）---------------- */
+:root {
+  --global-bg:        #f4f1e8;   /* 宣纸 */
+  --font-color:       #2b2b2b;   /* 墨 */
+  --text-highlight-color: #111111;
+  --card-bg:          #fbf9f3;
+  --card-meta:        #8a8578;
+
+  --search-bg:        #efece2;
+  --search-input-color: #2b2b2b;
+  --search-a-color:   #2b2b2b;
+
+  --sidebar-bg:       #efece2;
+  --sidebar-menu-bg:  #fbf9f3;
+
+  --btn-bg:           #3a3a3a;
+  --btn-hover-color:  #1a1a1a;
+  --text-bg-hover:    rgba(26, 26, 26, .55);
+
+  --hr-border:        #d6d0c0;
+  --hr-before-color:  #2b2b2b;
+
+  --blockquote-bg:    rgba(26, 26, 26, .045);
+  --blockquote-color: #5a564c;
+
+  --toc-link-color:   #6a6558;
+  --scrollbar-color:  #b8b2a2;
+  --default-bg-color: #3a3a3a;
+  --pseudo-hover:     #1a1a1a;
+
+  --tab-border-color:      #e2ddd0;
+  --tab-button-bg:         #eae6da;
+  --tab-button-color:      #2b2b2b;
+  --tab-button-hover-bg:   #dcd7c8;
+  --tab-button-active-bg:  #fbf9f3;
+
+  --mark-bg:          rgba(20, 20, 20, .26);   /* banner 蒙版 */
+
+  --card-box-shadow:       0 2px 10px 2px rgba(26, 26, 26, .06);
+  --card-hover-box-shadow: 0 4px 18px 4px rgba(26, 26, 26, .10);
+}
+
+/* ---------------- 暗色模式（浓墨）---------------- */
+[data-theme='dark'] {
+  --global-bg:        #121212;
+  --font-color:       rgba(238, 234, 224, .82);
+  --text-highlight-color: rgba(250, 248, 240, .96);
+  --card-bg:          #1a1a1a;
+  --card-meta:        #97927f;
+
+  --search-bg:        #1a1a1a;
+  --search-input-color: rgba(238, 234, 224, .82);
+  --search-a-color:   rgba(238, 234, 224, .82);
+
+  --sidebar-bg:       #1a1a1a;
+  --sidebar-menu-bg:  #232323;
+
+  --btn-bg:           #232323;
+  --btn-hover-color:  #6a6a6a;
+  --text-bg-hover:    #333333;
+
+  --hr-border:        rgba(214, 208, 192, .30);
+  --hr-before-color:  rgba(214, 208, 192, .70);
+
+  --blockquote-bg:    #232323;
+  --blockquote-color: rgba(238, 234, 224, .70);
+
+  --toc-link-color:   rgba(226, 221, 208, .62);
+  --scrollbar-color:  #55534b;
+
+  --tab-border-color:     #2e2e2e;
+  --tab-button-bg:        #232323;
+  --tab-button-color:     rgba(238, 234, 224, .82);
+  --tab-button-hover-bg:  #333333;
+  --tab-button-active-bg: #1a1a1a;
+
+  --timeline-bg:      #232323;
+  --reward-pop:       #232323;
+  --zoom-bg:          #1a1a1a;
+  --mark-bg:          rgba(0, 0, 0, .55);
+
+  --hl-bg:            #161616;
+  --hltools-bg:       #202020;
+  --hltools-color:    #b9b4a4;
+  --hlnumber-bg:      #161616;
+  --hlnumber-color:   rgba(238, 234, 224, .35);
+  --hlscrollbar-bg:   #2a2a2a;
+  --hlexpand-bg:      linear-gradient(180deg, rgba(22, 22, 22, .6), rgba(22, 22, 22, .9));
+}
+
+/* ---------------- 宣纸质感：淡淡的墨渍晕染 ---------------- */
+body {
+  background-image:
+    radial-gradient(ellipse 70% 50% at 12% 8%,  rgba(26, 26, 26, .045), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 88% 96%, rgba(26, 26, 26, .035), transparent 72%);
+  background-attachment: fixed;
+}
+[data-theme='dark'] body {
+  background-image:
+    radial-gradient(ellipse 70% 50% at 12% 8%,  rgba(255, 255, 255, .028), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 88% 96%, rgba(255, 255, 255, .020), transparent 72%);
+}
+
+/* ---------------- 卡片：宣纸边 + 轻墨晕 ---------------- */
+#recent-posts .recent-post-item,
+#aside-content .card-widget {
+  transition: box-shadow .35s ease, transform .35s ease, border-color .35s ease;
+  border: 1px solid rgba(26, 26, 26, .06);
+}
+#recent-posts .recent-post-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(26, 26, 26, .16);
+}
+[data-theme='dark'] #recent-posts .recent-post-item {
+  border-color: rgba(255, 255, 255, .07);
+}
+[data-theme='dark'] #recent-posts .recent-post-item:hover {
+  border-color: rgba(255, 255, 255, .18);
+}
+
+/* ---------------- 大图卡片（index_layout: 4）---------------- */
+#recent-posts .recent-post-item .post_cover {
+  height: 260px;
+}
+#recent-posts .recent-post-item .post_cover img {
+  transition: transform .6s cubic-bezier(.22, .61, .36, 1);
+}
+#recent-posts .recent-post-item:hover .post_cover img {
+  transform: scale(1.06);
+}
+#recent-posts .recent-post-item .recent-post-info .article-title {
+  font-size: 1.32em;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+@media (max-width: 768px) {
+  #recent-posts .recent-post-item .post_cover { height: 190px; }
+}
+
+/* ---------------- 顶部标题：墨色字 ---------------- */
+#page-header #site-title,
+#page-header #site-subtitle {
+  text-shadow: 0 2px 18px rgba(0, 0, 0, .45);
+  letter-spacing: .06em;
+}
+
+/* ==========================================================
+   点击水墨涟漪特效
+   ========================================================== */
+.ink-ripple {
+  position: fixed;
+  z-index: 99998;
+  pointer-events: none;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 58% 42% 55% 45% / 45% 58% 42% 55%;
+  background: radial-gradient(circle at 50% 50%,
+      rgba(26, 26, 26, .34) 0%,
+      rgba(26, 26, 26, .20) 38%,
+      rgba(26, 26, 26, .07) 62%,
+      rgba(26, 26, 26, 0)   78%);
+  mix-blend-mode: multiply;
+  transform: scale(0) rotate(var(--r, 0deg));
+  animation: inkSpread .95s cubic-bezier(.15, .6, .35, 1) forwards;
+  will-change: transform, opacity;
+}
+[data-theme='dark'] .ink-ripple {
+  background: radial-gradient(circle at 50% 50%,
+      rgba(255, 255, 255, .22) 0%,
+      rgba(255, 255, 255, .12) 40%,
+      rgba(255, 255, 255, 0)   75%);
+  mix-blend-mode: screen;
+}
+
+/* 第二层：更淡的晕染，扩得更慢，像墨渗进纸里 */
+.ink-ripple--halo {
+  animation-duration: 1.5s;
+  opacity: .55;
+  border-radius: 46% 54% 48% 52% / 52% 46% 54% 48%;
+}
+
+@keyframes inkSpread {
+  0%   { transform: scale(.2) rotate(var(--r, 0deg)); opacity: .85; }
+  55%  { opacity: .42; }
+  100% { transform: scale(var(--s, 26)) rotate(var(--r, 0deg)); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ink-ripple { display: none; }
+}

@@ -6,7 +6,7 @@ categories:
 tags:
   - 贪心
 description: 一些贪心的算法小知识
-cover: /img/cover-tech.svg
+cover: /img/covers/tanxin.webp
 comments: true
 ---
 

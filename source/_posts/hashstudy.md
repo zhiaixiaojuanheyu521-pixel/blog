@@ -6,7 +6,7 @@ categories:
 tags:
   - 哈希查找
 description: python的哈希查找
-cover: /img/cover-tech.svg
+cover: /img/covers/hashstudy.webp
 comments: true
 ---
 

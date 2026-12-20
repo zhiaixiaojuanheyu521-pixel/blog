@@ -56,10 +56,10 @@ avatar:
 disable_top_img: false
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img: /img/starry-sky.jpg
+default_top_img: /img/ink-banner.jpg
 
 # The banner image of index page
-index_img: /img/starry-sky.jpg
+index_img: /img/ink-banner.jpg
 
 # The banner image of archive page
 archive_img:
@@ -95,7 +95,7 @@ cover:
   archives_enable: true
   # When cover is not set, the default cover is displayed
   default_cover:
-    - /img/default_cover.svg
+    - /img/covers/default.webp
 
 # Replace Broken Images
 error_img:
@@ -699,25 +699,24 @@ site_verification:
 # --------------------------------------
 
 # Theme color for customize
-# Notice: color value must in double quotes like "#000" or may cause error!
-# 紫色系配色（主色 #A06BFF 取自站点头像/封面的渐变）
+# 水墨风：墨色主调，朱砂只用于极少量点缀（保持黑白）
 theme_color:
   enable: true
-  main: "#A06BFF"
-  paginator: "#C4A2FF"
-  button_hover: "#8A4DFF"
-  text_selection: "#B98CFF"
-  link_color: "#A98BFF"
-  meta_color: "#8B82A6"
-  hr_color: "#C4A2FF"
-  code_foreground: "#E3B7FF"
-  code_background: "rgba(160, 107, 255, .09)"
-  toc_color: "#A06BFF"
-  blockquote_padding_color: "#A06BFF"
-  blockquote_background_color: "#A06BFF"
-  scrollbar_color: "#A06BFF"
-  meta_theme_color_light: "#7E4DE0"
-  meta_theme_color_dark: "#100B1C"
+  main: "#3a3a3a"
+  paginator: "#6b6b6b"
+  button_hover: "#1a1a1a"
+  text_selection: "#c9c3b2"
+  link_color: "#4a4a4a"
+  meta_color: "#8a8578"
+  hr_color: "#c9c3b2"
+  code_foreground: "#3a3a3a"
+  code_background: "rgba(26, 26, 26, .05)"
+  toc_color: "#3a3a3a"
+  blockquote_padding_color: "#3a3a3a"
+  blockquote_background_color: "#3a3a3a"
+  scrollbar_color: "#b8b2a2"
+  meta_theme_color_light: "#f4f1e8"
+  meta_theme_color_dark: "#121212"
 
 # The user interface setting of category and tag page
 # Choose: index - same as Homepage UI / default - same as archives UI
@@ -750,7 +749,7 @@ preloader:
 enter_transitions: true
 
 # Default display mode - light (default) / dark
-display_mode: dark
+display_mode: light
 
 # Configuration for beautifying the content of the article
 beautify:
@@ -1002,9 +1001,12 @@ inject:
     - "<script>(function(){try{if(sessionStorage.getItem('yuu-intro-done'))return;}catch(e){}document.documentElement.classList.add('intro-active');setTimeout(function(){document.documentElement.classList.remove('intro-active');},13000);})();</script>"
     - '<link rel="stylesheet" href="/intro/intro.css">'
     # 紫色主题：覆盖 Butterfly 的 CSS 变量
-    - '<link rel="stylesheet" href="/css/yuu-purple.css">'
+    # 水墨主题样式
+    - '<link rel="stylesheet" href="/css/yuu-ink.css">'
   bottom:
     - '<script src="/intro/intro.js" defer></script>'
+    # 点击水墨涟漪特效
+    - '<script src="/js/ink-ripple.js" defer></script>'
 
 CDN:
   # The CDN provider for internal and third-party scripts

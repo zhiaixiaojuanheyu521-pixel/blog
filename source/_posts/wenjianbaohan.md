@@ -6,7 +6,7 @@ categories:
 tags:
   - FL
 description: 学习文件包含ing~
-cover: /img/cover-tech.svg
+cover: /img/covers/wenjianbaohan.webp
 comments: true
 ---
 

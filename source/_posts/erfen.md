@@ -6,7 +6,7 @@ categories:
 tags:
   - 二分查找
 description: 一些二分查找
-cover: /img/cover-erfen.webp
+cover: /img/covers/erfen.webp
 comments: true
 ---
 

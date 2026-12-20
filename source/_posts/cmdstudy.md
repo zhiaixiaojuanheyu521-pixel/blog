@@ -7,7 +7,7 @@ tags:
   - CTF
   - CMD
 description: 一些 CMD 题目的题解
-cover: /img/cover-tech.svg
+cover: /img/covers/cmdstudy.webp
 comments: true
 ---
 

@@ -6,7 +6,7 @@ categories:
 tags:
   - 排序
 description: 又学了一点算法喵！
-cover: /img/cover-tech.svg
+cover: /img/covers/paixu.webp
 comments: true
 ---
 

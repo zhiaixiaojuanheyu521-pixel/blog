@@ -7,7 +7,7 @@ tags:
   - CTF
   - PHP
 description: 关于一些PHP题的wp
-cover: /img/cover-tech.svg
+cover: /img/covers/phpstudy.webp
 comments: true
 ---
 

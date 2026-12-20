@@ -6,7 +6,7 @@ categories:
 tags:
   - URL
 description: 一些url的基础知识
-cover: /img/cover-tech.svg
+cover: /img/covers/urlwp.webp
 comments: true
 ---
 

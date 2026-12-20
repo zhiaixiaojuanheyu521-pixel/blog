@@ -6,7 +6,7 @@ categories:
 tags:
   - CTF
 description: 燃尽了喵！
-cover: /img/cover-tech.svg
+cover: /img/covers/myctfwp.webp
 comments: true
 ---
 

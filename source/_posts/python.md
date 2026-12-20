@@ -6,7 +6,7 @@ categories:
 tags:
   - python
 description: 一起学习python谢谢喵！
-cover: /img/cover-tech.svg
+cover: /img/covers/python.webp
 comments: true
 ---
 

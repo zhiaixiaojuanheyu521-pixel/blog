@@ -6,7 +6,7 @@ categories:
 tags:
   - WEB
 description: 奶杯的web的wp
-cover: /img/cover-tech.svg
+cover: /img/covers/nailong.webp
 comments: true
 ---
 

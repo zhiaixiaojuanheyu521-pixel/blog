@@ -6,7 +6,7 @@ categories:
 tags:
   - 模和字符串
 description: 偷偷学习算法中ing
-cover: /img/cover-tech.svg
+cover: /img/covers/monizifuchuan.webp
 comments: true
 ---
 

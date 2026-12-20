@@ -6,7 +6,7 @@ categories:
 tags:
   - HTML
 description: 关于html的一些知识补充
-cover: /img/cover-tech.svg
+cover: /img/covers/htmlstudy.webp
 comments: true
 ---
 

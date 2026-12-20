@@ -6,7 +6,7 @@ categories:
 tags:
   - docker
 description: 一些关于docker的基础命令
-cover: /img/cover-tech.svg
+cover: /img/covers/docker.webp
 comments: true
 ---
 

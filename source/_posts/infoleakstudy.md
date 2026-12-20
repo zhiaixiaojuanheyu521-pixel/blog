@@ -6,7 +6,7 @@ categories:
 tags:
   - 信息泄露
 description: 泄露的学习
-cover: /img/cover-tech.svg
+cover: /img/covers/infoleakstudy.webp
 comments: true
 ---
 

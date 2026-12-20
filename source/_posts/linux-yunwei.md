@@ -6,7 +6,7 @@ categories:
 tags:
   - Linux
 description: 一些关于运维方面 Linux 的基础命令
-cover: /img/cover-tech.svg
+cover: /img/covers/linux-yunwei.webp
 comments: true
 ---
 
